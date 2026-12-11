@@ -144,7 +144,7 @@ local_ops = type("LocalOperations", (), {
 })
 
 # Config
-TOKEN = "9085319463:AAF_aoQkJmrCgbMF-0OeW2Ofe0ROct6hPjI".strip()
+TOKEN = "8824368847:AAFHliKHdrmUpB61ZwC0i_aOmMG8gNw9On8".strip()
 if not TOKEN:
     raise SystemExit("❌ BOT_TOKEN not set!")
 
